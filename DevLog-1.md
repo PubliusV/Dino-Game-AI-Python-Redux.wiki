@@ -1,0 +1,1 @@
+So apparently CB is an even madder Aussie than I thought. He codes his neural networks by hand - at least that's what it looks like. I'll need to decide if I want to do the same or if I should just use a library. If I go the library route, I may need to change from his approach on the game reconstruction side. I guess we'll see.
